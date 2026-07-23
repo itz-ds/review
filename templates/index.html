@@ -1,0 +1,28 @@
+{% extends 'base\base.html' %}
+{% load static %}
+{% block main %}
+<h2 class="pb-3">Latest Reviews</h2>
+{% for review in reviews %}
+<div class="py-3 row align-items-start content">
+    <div class="col-2 overflow-hidden cover-area d-none d-md-flex justify-content-center">
+        <img src={{review.cover_url}} alt="" class="cover h-100">
+    </div>
+    <div class="col-10">
+
+        <h3><a href="{% url 'content' id=review.id %}" class="text-black">{{review.title}}</a></h3>
+        <div class="latest-publish-details border-bottom d-flex gap-3 align-items-end text-end mb-2">
+            <span class="d-flex gap-1 align-items-end text-bottom">
+                <img src={{review.post_by.profile_pic_url}} alt="" class="rounded img-fluid content-profile-pic pb-1">
+                <a href="{% url 'author' id=review.post_by.id %}" class="text-black">{{review.post_by}}</a>
+            </span>
+            <span><i class="bi bi-tags-fill"></i> <a href="{% url 'category' id=review.category.id %}" class="text-black">{{review.category}}</a></span>
+            <span><i class="bi bi-calendar-event-fill"></i> {{review.published_on}}</span>
+        </div>
+        <p>
+            {{review.content | truncatechars:320}}
+        </p>
+    </div>
+    
+</div>
+{% endfor %}
+{% endblock %}

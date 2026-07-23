@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REVIEWER | {% block title %}Home{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Geomini:wght@200..800&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lilita+One&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg pt-4 pb-2">
+        <div class="container d-flex align-items-end">
+
+            <h1><a href="{% url 'home' %}" class="navbar-brand">.REVIEWER</a></h1>
+            <button class="navbar-toggler mb-3" type="button" data-bs-toggle="collapse" data-bs-target="#nc" >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nc">
+                <ul class="navbar-nav ms-auto my-3">
+                    <li class="nav-item"><a href="{% url 'home' %}" class="nav-link text-end btn  rounded rounded-pill px-3">HOME</a></li>
+                    <li class="nav-item"><a href="{% url 'category' id=4 %}" class="nav-link text-end btn  rounded rounded-pill px-3">BOOKS</a></li>
+                    <li class="nav-item"><a href="{% url 'category' id=5 %}" class="nav-link text-end btn  rounded rounded-pill px-3">MOVIES</a></li>
+                    <li class="nav-item"><a href="{% url 'category' id=6 %}" class="nav-link text-end btn  rounded rounded-pill px-3">GAMES</a></li>
+                    <li class="nav-item"><a href="{% url 'post' %}" class="nav-link text-end btn  rounded rounded-pill px-3">POST</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div style="background-color: ivory;">
+
+        <div class="container py-5">
+            {% block main %}
+            {% endblock %}
+        </div>
+    </div>
+
+    <footer class="footer py-3">
+        <h4 class="container">.REVIEWER</h4>
+        <p class="container">&copy;2026 <span class="fw-bolder">REVIEWER</span>. All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

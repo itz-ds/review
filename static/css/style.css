@@ -1,0 +1,62 @@
+
+*{
+  font-family: "Google Sans", sans-serif;
+}
+.navbar-brand{
+  font-family: "Lilita One", sans-serif !important;
+  font-size: 50px !important;
+  color: ivory !important;
+}
+.footer h4{
+  font-family: "Lilita One", sans-serif !important;
+  color: ivory !important;
+}
+.navbar, .footer{
+    background-color:seagreen !important;
+    color: ivory ;
+}
+.footer{
+  margin-top: auto;
+  height: 150px;
+}
+.navbar-nav .nav-link{
+    color: ivory;
+    font-weight: 600;
+    transition: .5s;
+}
+.navbar-nav .nav-link:hover{
+    background-color: black;
+    color: white;   
+}
+.cover-area{
+  height: 150px;
+}
+.content-area{
+  height: ;
+}
+.content-profile-pic{
+  height: 20px;
+  width: 20px;
+}
+.content-publish-details{
+  height: 24px;
+}
+.content-cover{
+  height: 350px;
+}
+.profile-details{
+  background-color:seagreen !important;
+    color: ivory ;
+}
+.profile-pic{
+  width: 100px;
+  border: 5px ivory solid;
+}
+.form-control:focus, .form-select:focus{
+  border-color: seagreen !important;
+  box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.075) inset, 0px 0px 8px seagreen !important;
+}
+.post-btn{
+  color: ivory !important;
+  font-weight: bolder !important;
+}
